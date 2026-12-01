@@ -5,7 +5,7 @@
       "bitrate": 1000000,
       "txqueuelen": 128
     },
-    "kernel": "6.12.109+rpt-rpi-2712",
+    "kernel": "6.12.115+rpt-rpi-2712",
     "os_release": "Debian GNU/Linux 12 (bookworm)"
   },
   "mcus": {
@@ -135,10 +135,10 @@
     },
     "KlipperScreen": {
       "branch": "master",
-      "commit": "34610cea",
-      "commit_date": "2026-10-25",
+      "commit": "dce25ae2",
+      "commit_date": "2026-11-29",
       "origin": "https://github.com/KlipperScreen/KlipperScreen.git",
-      "version": "v0.4.7-205-g34610ce"
+      "version": "v0.4.7-237-gdce25ae"
     },
     "crowsnest": {
       "branch": "master",

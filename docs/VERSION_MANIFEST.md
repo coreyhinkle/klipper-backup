@@ -13,7 +13,7 @@
 |:---|:---|
 | **Host Hardware** | `Raspberry Pi Compute Module 5 Rev 1.0` |
 | **Operating System** | `Debian GNU/Linux 12 (bookworm)` |
-| **Linux Kernel** | `6.12.109+rpt-rpi-2712` |
+| **Linux Kernel** | `6.12.115+rpt-rpi-2712` |
 | **CAN Interface (`can0`)** | Bitrate `1000000` (1 Mbps), `txqueuelen 128` |
 
 ---
@@ -28,7 +28,7 @@
 | **moonraker** | `v0.11.0-4-gb559b9a` | [`b559b9a8`](https://github.com/Arksine/moonraker/commit/b559b9a8) | 2026-10-21 | `master` |
 | **mainsail** | `v2.19.0` | — | — | — |
 | **mainsail-config** | `v1.2.1-1-gff3869a` | [`ff3869a6`](https://github.com/mainsail-crew/mainsail-config/commit/ff3869a6) | 2024-11-24 | `master` |
-| **KlipperScreen** | `v0.4.7-205-g34610ce` | [`34610cea`](https://github.com/KlipperScreen/KlipperScreen/commit/34610cea) | 2026-10-25 | `master` |
+| **KlipperScreen** | `v0.4.7-237-gdce25ae` | [`dce25ae2`](https://github.com/KlipperScreen/KlipperScreen/commit/dce25ae2) | 2026-11-29 | `master` |
 | **katapult** | `v0.0.1-111-g32584cb` | [`32584cbb`](https://github.com/Arksine/katapult/commit/32584cbb) | 2026-03-05 | `master` |
 | **crowsnest** | `v4.1.17-1-g9cc3d4a` | [`9cc3d4af`](https://github.com/mainsail-crew/crowsnest/commit/9cc3d4af) | 2025-10-07 | `master` |
 | **Klipper-Adaptive-Meshing-Purging** | `v1.1.2-14-g997838c` | [`997838cb`](https://github.com/kyleisah/Klipper-Adaptive-Meshing-Purging/commit/997838cb) | 2026-09-13 | `main` |
