@@ -49,6 +49,7 @@
 | **`[mcu magenta]`** | Toolhead 3 (T3 - Dragon Burner, Bare-Board/Dock Staged) | BTT EBB36 CAN v1.2 (STM32G0B1) | `stm32g0b1xx` | `fc8da1eddec9` | **`v0.13.0-800-g9cb99754`** | `192` |
 | **`[mcu yellow]`** | Toolhead 4 (T4 - Dragon Burner, Standby/Bare-Board) | BTT EBB36 CAN v1.2 (STM32G0B1) | `stm32g0b1xx` | `ce0655e3d001` | **`v0.13.0-800-g9cb99754`** | `192` |
 | **`[mcu hexa]`** | mcu hexa | Unknown | `stm32f072xb` | `` | **`v0.13.0-800-g9cb99754`** | `192` |
+| **`[mcu white]`** | mcu white | Unknown | `stm32g0b1xx` | `` | **`v0.13.0-800-g9cb99754`** | `192` |
 
 ---
 
