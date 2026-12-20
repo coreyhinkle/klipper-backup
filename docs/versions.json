@@ -151,10 +151,10 @@
     },
     "KlipperScreen": {
       "branch": "master",
-      "commit": "dce25ae2",
-      "commit_date": "2026-11-29",
+      "commit": "c198419f",
+      "commit_date": "2026-12-17",
       "origin": "https://github.com/KlipperScreen/KlipperScreen.git",
-      "version": "v0.4.8-33-gdce25ae"
+      "version": "v0.4.8-60-gc198419"
     },
     "crowsnest": {
       "branch": "master",
