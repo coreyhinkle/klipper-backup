@@ -13,7 +13,7 @@
 |:---|:---|
 | **Host Hardware** | `Raspberry Pi Compute Module 5 Rev 1.0` |
 | **Operating System** | `Debian GNU/Linux 12 (bookworm)` |
-| **Linux Kernel** | `6.12.115+rpt-rpi-2712` |
+| **Linux Kernel** | `6.12.119+rpt-rpi-2712` |
 | **CAN Interface (`can0`)** | Bitrate `1000000` (1 Mbps), `txqueuelen 128` |
 
 ---
@@ -25,7 +25,7 @@
 | **klipper** | `v0.13.0-800-g9cb99754` | [`9cb99754`](https://github.com/Klipper3d/klipper/commit/9cb99754) | 2026-10-13 | `master` |
 | **klipper-toolchanger-easy** | `e881fe4` | [`e881fe40`](https://github.com/jwellman80/klipper-toolchanger-easy/commit/e881fe40) | 2026-07-30 | `main` |
 | **klipper-toolchanger** | `9e69d6a` | [`9e69d6ac`](https://github.com/viesturz/klipper-toolchanger/commit/9e69d6ac) | 2026-10-19 | `main` |
-| **moonraker** | `v0.11.0-4-gb559b9a` | [`b559b9a8`](https://github.com/Arksine/moonraker/commit/b559b9a8) | 2026-10-21 | `master` |
+| **moonraker** | `v0.11.0-11-g73e8d79` | [`73e8d797`](https://github.com/Arksine/moonraker/commit/73e8d797) | 2026-12-02 | `master` |
 | **mainsail** | `v2.19.0` | — | — | — |
 | **mainsail-config** | `v1.2.1-1-gff3869a` | [`ff3869a6`](https://github.com/mainsail-crew/mainsail-config/commit/ff3869a6) | 2024-11-24 | `master` |
 | **KlipperScreen** | `v0.4.8-60-gc198419` | [`c198419f`](https://github.com/KlipperScreen/KlipperScreen/commit/c198419f) | 2026-12-17 | `master` |

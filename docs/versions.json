@@ -5,7 +5,7 @@
       "bitrate": 1000000,
       "txqueuelen": 128
     },
-    "kernel": "6.12.115+rpt-rpi-2712",
+    "kernel": "6.12.119+rpt-rpi-2712",
     "os_release": "Debian GNU/Linux 12 (bookworm)"
   },
   "mcus": {
@@ -211,10 +211,10 @@
     },
     "moonraker": {
       "branch": "master",
-      "commit": "b559b9a8",
-      "commit_date": "2026-10-21",
+      "commit": "73e8d797",
+      "commit_date": "2026-12-02",
       "origin": "https://github.com/Arksine/moonraker",
-      "version": "v0.11.0-4-gb559b9a"
+      "version": "v0.11.0-11-g73e8d79"
     },
     "moonraker-timelapse": {
       "branch": "main",
